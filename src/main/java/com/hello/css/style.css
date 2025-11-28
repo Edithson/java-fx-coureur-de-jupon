@@ -1,0 +1,14 @@
+/* changer la couleur de background de la scene */
+/* changer la couleur de background de la scene au survole du curseur */
+
+.root {
+    -fx-background-color: #f27c7c;
+    -fx-font-family: sans-serif, serif, Verdana, Geneva, Tahoma;
+}
+
+.root:hover {
+    -fx-background-color: #b83c3c;
+    -fx-cursor: pointer;
+}
+
+/* Changement de la couleur du rectangle */

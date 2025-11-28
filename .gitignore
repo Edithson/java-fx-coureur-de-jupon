@@ -1,0 +1,36 @@
+### Fichiers et dossiers Maven ###
+# Dossier de build (compilation)
+/target/
+
+# Logs de Maven (si utilisés)
+log/
+*.log
+
+# Fichiers de configuration IDE
+*.iml
+.idea/
+.vscode/
+
+### Fichiers Java ###
+# Fichiers de classe compilés (.class)
+*.class
+
+# Fichiers JAR/WAR/EAR
+*.jar
+*.war
+*.ear
+
+# Fichiers de sauvegarde d'IDE/Système
+*~
+*.bak
+*.swp
+.DS_Store
+
+# Fichiers générés par l'IDE (si différents de .idea)
+/bin/
+
+# Fichiers d'historique de l'IDE
+*.history
+
+# Fichiers de la machine virtuelle (VM) Java
+*.vmoptions
